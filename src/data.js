@@ -3,7 +3,7 @@ export const profile = {
   name: "SANKALP SHEKHAR AWASTHI",
   roles: ["Software Developer", "Full Stack Developer"],
   intro: "B.Tech CSE student at UPES. Mujhe web apps banana aur problems solve karna pasand hai.",
-  photo: "port_pic.jpeg",        // public/ me apni photo daalo, e.g. "/photo.jpg"
+  photo: "/port_pic.jpeg",        // public/ me apni photo daalo, e.g. "/photo.jpg"
   resume: "/resume.pdf",      // public/resume.pdf ko apne resume se replace karo
   email: "sankalpawasthi05@gmail.com",
   github: "https://github.com/sankalpawasthi05-collab",
@@ -51,13 +51,13 @@ export const projects = [
   //   github: "https://github.com/your-username",
   // },
   {
-    title: "Personal Portfolio",
-    description: "Responsive portfolio with scroll animations and a contact form.",
-    tech: ["React", "Tailwind", "Vite"],
-    image: "/portfolioss.jpeg",
-    live: "",
-    github: "https://github.com/your-username",
-  },
+  title: "Personal Portfolio",
+  description: "Responsive portfolio with scroll animations and a contact form.",
+  tech: ["React", "Tailwind", "Vite"],
+  image: "/portfolioss.jpeg",
+  live: "https://sankalp-portfolio-steel.vercel.app",
+  github: "https://github.com/sankalpawasthi05-collab/sankalp-portfolio",
+},
 ];
 
 export const experience = [
