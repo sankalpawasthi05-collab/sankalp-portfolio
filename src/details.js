@@ -32,4 +32,9 @@ export const projectInfo = [
     "Integrated interactive animations and modern UI elements.",
     "Focused on responsive design and smooth user navigation."
   ],
+  [
+    "Developed a responsive grocery shopping frontend using React.",
+    "Created reusable UI components and product-focused layouts.",
+    "Focused on clean design and user-friendly navigation."
+  ],
 ];
