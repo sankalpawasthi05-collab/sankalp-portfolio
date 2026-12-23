@@ -2,8 +2,7 @@
 export const profile = {
   name: "SANKALP SHEKHAR AWASTHI",
   roles: ["Software Developer", "Full Stack Developer"],
-  intro:
-    "B.Tech CSE student at UPES. Mujhe web apps banana aur problems solve karna pasand hai.",
+  intro: "Computer Science undergraduate at UPES, passionate about building modern web applications, solving real-world problems, and continuously expanding my software development skills.",
   photo: "/port_pic.jpeg",
   resume: "/resume.pdf",
   email: "sankalpawasthi05@gmail.com",
