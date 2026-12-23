@@ -52,7 +52,7 @@ export const projects = [
     description:
       "Responsive grocery shopping interface with reusable UI components and product-focused layouts.",
     tech: ["React", "JavaScript", "HTML", "CSS"],
-    image: "/project.svg",
+    image: "/grocery.png",
     live: "",
     github:
       "https://github.com/sankalpawasthi05-collab/grocery-store-frontend",
