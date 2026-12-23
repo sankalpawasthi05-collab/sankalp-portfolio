@@ -1,0 +1,54 @@
+@import "tailwindcss";
+
+/* Theme: rang badalne ho to yahi values badlo */
+@theme {
+  --color-slate-950: #0f0a24;
+  --color-slate-900: #191236;
+  --color-slate-800: #251b4d;
+  --color-slate-700: #3b2d72;
+  --color-slate-600: #52419a;
+  --color-slate-500: #8b83b5;
+  --color-slate-400: #b4aed6;
+  --color-slate-300: #dcd8f2;
+  --color-cyan-400: #a78bfa;
+}
+
+html { scroll-behavior: smooth; }
+body {
+  @apply bg-slate-950 text-slate-100;
+  background-image:
+    linear-gradient(#a78bfa0d 1px, transparent 1px),
+    linear-gradient(90deg, #a78bfa0d 1px, transparent 1px),
+    radial-gradient(circle at 15% 20%, #7c3aed55, transparent 45%),
+    radial-gradient(circle at 85% 70%, #2563eb44, transparent 45%);
+  background-size: 44px 44px, 44px 44px, 100% 100%, 100% 100%;
+  background-attachment: fixed;
+}
+
+@keyframes pop {
+  0% { opacity: 0; transform: translateY(40px) scale(0.85); }
+  70% { opacity: 1; transform: translateY(-6px) scale(1.03); }
+  100% { opacity: 1; transform: none; }
+}
+@keyframes float { 50% { transform: translateY(-14px); } }
+@keyframes nudge { 50% { transform: translateX(10px); } }
+@keyframes drop { 50% { transform: translateY(12px); } }
+
+.pop { animation: pop 0.6s ease-out both; }
+.float { animation: float 4s ease-in-out infinite; }
+.nudge { animation: nudge 1.2s ease-in-out infinite; }
+.bounce { animation: drop 1.2s ease-in-out infinite; }
+
+/* Nav link click karne par heading highlight */
+section:target h2 { color: var(--color-cyan-400); }
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .pop, .float, .nudge, .bounce { animation: none; opacity: 1; }
+}
+
+.grad {
+  background: linear-gradient(90deg, #c4b5fd, #818cf8, #60a5fa);
+  background-clip: text;
+  color: transparent;
+}
