@@ -28,16 +28,6 @@ export const skillInfo = {
 // PROJECT HIGHLIGHTS
 export const projectInfo = [
   [
-    "Developed a responsive grocery shopping interface with an intuitive user experience.",
-    "Implemented reusable UI components and product-focused layouts.",
-    "Focused on responsive design and frontend functionality."
-  ],
-  [
-    "Developed a Gym Management System using Java and Object-Oriented Programming.",
-    "Structured application functionality using OOP principles.",
-    "Implemented a graphical user interface for application interaction."
-  ],
-  [
     "Designed and developed a personal portfolio using React.",
     "Integrated interactive animations and modern UI elements.",
     "Focused on responsive design and smooth user navigation."
