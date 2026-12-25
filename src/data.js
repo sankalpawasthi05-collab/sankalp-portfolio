@@ -58,17 +58,21 @@ export const projects = [
   },
 ];
 
+
 export const experience = [
   {
     title: "AI Agents Intern — Build Together",
     time: "June 2026 – July 2026",
     points: [
-      "Contributed to application development using Frappe and ERPNext.",
-      "Worked on React Admin Portal integration and Careers module development.",
-      "Gained hands-on experience with real-world development workflows in a remote team.",
+      "Contributed to software development using Frappe and ERPNext.",
+      "Gained hands-on experience working with the company's HRMS application.",
+      "Collaborated with the team during the internship program."
     ],
+    certificate: "/internship-certificate.pdf",
+    recommendation: "/recommendation-letter.pdf",
   },
 ];
+
 
 export const education = [
   {
